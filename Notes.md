@@ -59,3 +59,5 @@ https://www.manageengine.com/products/exchange-reports/index.html?ERPID=115&kw=%
 ### 3rd party add-on for custom disclaimers in Exchange
 
 https://www.codetwo.com/admins-blog/email-signatures-and-disclaimers-on-microsoft-exchange-servers-side/
+
+### Charts of general email stats rather than about this specific email?
