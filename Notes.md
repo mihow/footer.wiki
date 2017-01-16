@@ -51,3 +51,11 @@ https://technet.microsoft.com/en-us/library/dn600437(v=exchg.150).aspx#Anchor_2
 ### Code examples for Exchange Server
 
 https://code.msdn.microsoft.com/office/Exchange-2013-101-Code-3c38582c/view/SamplePack#content
+
+### Analytics / Reporting for Exchange
+
+https://www.manageengine.com/products/exchange-reports/index.html?ERPID=115&kw=%2Bexchange%20%2Bserver%20%2Btracking&adId=16567924229&gclid=Cj0KEQiA-_HDBRD2lomhoufc1JkBEiQA0TVMmoKUpmFf6t9vT1RofhM4exBQP94_ZNTunkhjwVItvBUaAoGN8P8HAQ
+
+### 3rd party add-on for custom disclaimers in Exchange
+
+https://www.codetwo.com/admins-blog/email-signatures-and-disclaimers-on-microsoft-exchange-servers-side/
