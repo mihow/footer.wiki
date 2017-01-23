@@ -14,6 +14,8 @@
     - The language the browser/client that opened the email is set to
     - Country based on language? still testing this
     - Number of languages, readers per language
+  - User agent:
+    - What browser or email client the opener is using (except in Gmail)
 
 - Data we can use if we collect meta data about outgoing email:
   - ...
