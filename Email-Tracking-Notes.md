@@ -3,3 +3,6 @@ https://ci4.googleusercontent.com/proxy/7_M3WtohmxPvUtIQoxpwk8Id1t-pBCieV84K_DLN
 
 Gmail caching policy update, we can see each email open, even if we can't see the original IP:
 https://movableink.com/blog/real-time-content-and-re-open-tracking-return-to-gmail/
+
+Gmails image policies:
+https://support.google.com/mail/answer/145919?hl=en
