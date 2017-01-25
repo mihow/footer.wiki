@@ -3,6 +3,7 @@
 
 - Generative image based on all email statistics we have
   - Visualization with punctuation, etc?
+  - Stats from whitney sending over all
 
 - "Forward to friend" link
   - Forward the final email to a special address that parses the entire header (from source to destination), generates an image/text, puts it in an email and sends it back to them.
