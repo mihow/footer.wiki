@@ -12,4 +12,4 @@
   - Any other data we can get for that moment in time (could be the moment they received the email, or for the given moment they open it)
 
 - Generative timeline
-  - We can probably see time better than any other data. Times can be save to database, shown 
+  - We can probably see time better than any other data. Times can be save to database, shown in some sort of visualization.
