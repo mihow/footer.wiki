@@ -7,6 +7,15 @@ Notable ones (i've email all of their support teams)
 - xlink.io
 - codetwo.com
 
+### Reading and modifying messages in the Exchange 2013 transport pipeline
+https://msdn.microsoft.com/en-us/library/office/aa579261(v=exchg.150).aspx
+
+### Managing Transport Agents
+https://technet.microsoft.com/en-us/library/bb125175(v=exchg.150).aspx
+
+### Mail Flow Rule Actions (Add BCC or Disclaimer to all emails)
+https://technet.microsoft.com/en-us/library/aa998315(v=exchg.160).aspx
+
 ### Adding a "disclaimer" to all outgoing email in Exchange
 
 https://technet.microsoft.com/en-us/library/dn600323(v=exchg.150).aspx
