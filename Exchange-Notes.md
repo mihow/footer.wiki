@@ -2,6 +2,11 @@
 
 https://www.slipstick.com/addins/disclaimer-signature-tools-for-exchange-server/
 
+Notable ones (i've email all of their support teams)
+- exclaimer.com
+- xlink.io
+- codetwo.com
+
 ### Adding a "disclaimer" to all outgoing email in Exchange
 
 https://technet.microsoft.com/en-us/library/dn600323(v=exchg.150).aspx
