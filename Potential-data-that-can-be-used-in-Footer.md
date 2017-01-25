@@ -16,6 +16,10 @@
     - Number of languages, readers per language
   - User agent:
     - What browser or email client the opener is using (except in Gmail)
+  - Multiple opens:
+
+- Data we can use if we can get a unique ID in each footer (for the current dynamic image tag)
+    - We should be able to show the data above for each time the email is opened. For example, if it's opened from an iPhone in Portland, then Firefox in Beaverton, etc.
 
 - Data we can use if we collect meta data about outgoing email:
   - ...
