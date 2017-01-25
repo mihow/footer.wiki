@@ -1,7 +1,16 @@
+### 3rd party tools for more advanced "disclaimers"
+
+https://www.slipstick.com/addins/disclaimer-signature-tools-for-exchange-server/
+
 ### Adding a "disclaimer" to all outgoing email in Exchange
 
 https://technet.microsoft.com/en-us/library/dn600323(v=exchg.150).aspx
 https://technet.microsoft.com/en-us/library/dn600437(v=exchg.150).aspx
+
+### There is a way to register disclaimers from the command line
+
+Can we generate a new footer say every 10 minutes and register that?
+The script that generates the footer could be a shell script that fetches info from a database and formats a new footer. Or just fetches the fresh, fully-formatted html block from a remote server.
 
 ### See "Formatting your disclaimer" there is a place to add variables:
 
