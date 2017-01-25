@@ -1,0 +1,1 @@
+- Do you have an Exchange Test Environment setup? Could we test a Mail Transport Rule there?
