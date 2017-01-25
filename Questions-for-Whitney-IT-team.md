@@ -1,3 +1,3 @@
 - Do you have an Exchange Test Environment setup? Could we test a Mail Transport Rule there?
 - Are you currently logging or tracking any email stats? https://technet.microsoft.com/en-us/library/aa997984(v=exchg.160).aspx
-- Would they be willing to install a 3rd party product to manage email footers/disclaimers?
+- Would they be willing to install a 3rd party product to manage email footers/disclaimers server-side?
